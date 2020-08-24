@@ -1,0 +1,8 @@
+{
+  "name": "@istickets/common",
+  "author": "Ivan Sokolovskii",
+  "description": "Shared library for Ticketing project services",
+  "version": "1.0.0",
+  "dependencies": {
+  }
+}
